@@ -7,9 +7,9 @@ Luke is Lucene Indexing Toolbox created by Andrzej Bialecki. The tools solves th
 The tool has evolved into a plugginable framework. One of the notable plugins is the one allowing you to read a Lucene indix stored in HDFS (Hadoop Distributed File System).
 
 In the current 4.3.0 version (this project) the following plugins are available:
-Analyzer tool: Tool for analyzing analyzers, by Mark Harwood.
-Hadoop plugin: Open indexes located on any filesystem supported by Hadoop (0.20.1).
-Scripting Luke: JavasSript interactive shell powered by Rhino.
-Custom Similarity: plugin for designing custom similarity, powered by Rhino.
-Vocabulary Analysis Tool: Tool for showing indexe's vocabulary growth, by Mark Harwood.
-Zipf distributions: Tool for showing term popularity distributions, by Mark Harwood.
+1. Analyzer tool: Tool for analyzing analyzers, by Mark Harwood.
+2. Hadoop plugin: Open indexes located on any filesystem supported by Hadoop (0.20.1).
+3. Scripting Luke: JavasSript interactive shell powered by Rhino.
+4. Custom Similarity: plugin for designing custom similarity, powered by Rhino.
+5. Vocabulary Analysis Tool: Tool for showing indexe's vocabulary growth, by Mark Harwood.
+6. Zipf distributions: Tool for showing term popularity distributions, by Mark Harwood.
