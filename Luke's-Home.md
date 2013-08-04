@@ -9,7 +9,7 @@ The tool has evolved into a plugable framework. One of the notable plugins is th
 In the current 4.3.0 version (this project) the following plugins are available:
 * Analyzer tool: Tool for analyzing analyzers, by Mark Harwood.
 * Hadoop plugin: Open indexes located on any filesystem supported by Hadoop (0.20.1).
-* Scripting Luke: JavasSript interactive shell powered by Rhino.
+* Scripting Luke: JavaScript interactive shell powered by Rhino.
 * Custom Similarity: plugin for designing custom similarity, powered by Rhino.
-* Vocabulary Analysis Tool: Tool for showing indexe's vocabulary growth, by Mark Harwood.
+* Vocabulary Analysis Tool: Tool for showing index's vocabulary growth, by Mark Harwood.
 * Zipf distributions: Tool for showing term popularity distributions, by Mark Harwood.
