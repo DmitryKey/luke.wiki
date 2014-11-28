@@ -1,0 +1,3 @@
+This is a list of projects that rely on this luke repo:
+
+![Jackrabbit Oak Logo](http://jackrabbit.apache.org/oak/docs/oak_logo.png) [Jackrabbit Oak](http://jackrabbit.apache.org/oak/docs/query/lucene.html) is a scalable and performant hierarchical content repository for use as the foundation of modern world-class web sites and other demanding content applications.
