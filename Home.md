@@ -6,3 +6,5 @@ Welcome to the luke wiki!
 ## Working with your lucene index
 
 [Exporting index to xml](Exporting index to xml)
+
+[Projects that use luke](Projects that use luke)
