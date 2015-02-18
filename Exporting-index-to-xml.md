@@ -1,4 +1,4 @@
-There are different goals of why you would want to export your lucene index or part of the index to an xml file for further processing.
+There are different goals of why you would want to export your Lucene / Solr index or part of the index to an xml file for further processing.
 
 One such goal is extracting the indexed tokens.
 
