@@ -6,7 +6,7 @@ Luke is Lucene Indexing Toolbox created by Andrzej Bialecki. The tool solves the
 
 The tool has evolved into a plugable framework. One of the notable plugins is the one allowing you to read a Lucene index stored in HDFS (Hadoop Distributed File System).
 
-In the current 4.3.0 version (this project) the following plugins are available:
+In the current 4.10.4 version (this project) the following plugins are available:
 * Analyzer tool: Tool for analyzing analyzers, by Mark Harwood.
 * Hadoop plugin: Open indexes located on any filesystem supported by Hadoop (0.20.1).
 * Scripting Luke: JavaScript interactive shell powered by Rhino.
