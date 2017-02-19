@@ -36,3 +36,4 @@ Windows package: https://chocolatey.org/packages/luke.portable
 1. Dmitry Kan's lightning talk on luke at ApacheCon'15 (Austin, Texas): https://www.youtube.com/watch?list=PLGeM09tlguZTaS5FNoJGYEohaubtIvErS&v=fQAAzpk4oQ4#t=392
 1. Blogpost "LUKE – LUCENE INDEX INSPECTOR": https://datafireball.com/2016/03/08/luke-lucene-index-inspector/
 1. Luke mentioned in Wikipedia: https://en.wikipedia.org/wiki/Apache_Lucene#cite_note-24
+1. Luke mentioned in the book "Apache Solr: A Practical Approach to Enterprise Search" by Dikshant Shahi: https://books.google.fi/books?id=5YZNCwAAQBAJ&pg=PA76&lpg=PA76&dq=https://github.com/DmitryKey/luke+-site:https://github.com/DmitryKey/luke&source=bl&ots=ag5c9UtAYR&sig=rIwerb7OAWF8mkZl8nLrrPne4To&hl=en&sa=X&redir_esc=y#v=onepage&q=https%3A%2F%2Fgithub.com%2FDmitryKey%2Fluke%20-site%3Ahttps%3A%2F%2Fgithub.com%2FDmitryKey%2Fluke&f=false
