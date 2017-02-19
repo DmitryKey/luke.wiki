@@ -31,3 +31,5 @@ Zipf distributions: Tool for showing term popularity distributions, by Mark Harw
 1. Article on Big Data Zone of DZone: https://dzone.com/articles/luke-621-release-and-all-things-open-source
 1. Writeup by PayPal Engineering on using luke and Elasticsearch: https://www.paypal-engineering.com/2016/08/10/powering-transactions-search-with-elastic-learnings-from-the-field/
 1. Dmitry Kan's lightning talk on luke at ApacheCon'15 (Austin, Texas): https://www.youtube.com/watch?list=PLGeM09tlguZTaS5FNoJGYEohaubtIvErS&v=fQAAzpk4oQ4#t=392
+1. Blogpost "LUKE – LUCENE INDEX INSPECTOR": https://datafireball.com/2016/03/08/luke-lucene-index-inspector/
+1. Luke mentioned in Wikipedia: https://en.wikipedia.org/wiki/Apache_Lucene#cite_note-24
