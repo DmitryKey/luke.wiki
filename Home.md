@@ -30,3 +30,4 @@ Zipf distributions: Tool for showing term popularity distributions, by Mark Harw
 1. Luke in DZone Hibernate Search refcardz by Sanne Grinovero: https://dzone.com/refcardz/getting-started-with-hibernate
 1. Article on Big Data Zone of DZone: https://dzone.com/articles/luke-621-release-and-all-things-open-source
 1. Writeup by PayPal Engineering on using luke and Elasticsearch: https://www.paypal-engineering.com/2016/08/10/powering-transactions-search-with-elastic-learnings-from-the-field/
+1. Dmitry Kan's lightning talk on luke at ApacheCon'15 (Austin, Texas): https://www.youtube.com/watch?list=PLGeM09tlguZTaS5FNoJGYEohaubtIvErS&v=fQAAzpk4oQ4#t=392
