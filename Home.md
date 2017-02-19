@@ -1,8 +1,6 @@
-Welcome to the luke wiki!
+Welcome to the luke's wiki!
 
-Welcome to the luke wiki!
-
-This page summarizes the features of the tool.
+This page summarizes the features of the toolbox for your Lucene index.
 
 Luke is Lucene Indexing Toolbox created by Andrzej Bialecki. The tool solves the need of a Lucene / Solr engineer to have a deep view into what is actually stored in the index and get insight into the index stats.
 
