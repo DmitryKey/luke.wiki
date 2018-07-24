@@ -18,12 +18,12 @@ Zipf distributions: Tool for showing term popularity distributions, by Mark Harw
 
 ## Working with your lucene index
 
-[Exporting index to xml](Exporting index to xml)
+[Exporting index to xml](https://github.com/DmitryKey/luke/wiki/Exporting-index-to-xml)
 
-[Projects that use luke](Projects that use luke)
+[Projects that use luke](https://github.com/DmitryKey/luke/wiki/Projects-that-use-luke)
 
 ## Luke UI
-[Styling Luke](Styling luke)
+[Styling Luke](https://github.com/DmitryKey/luke/wiki/Styling-luke)
 
 ## Luke distribution
 Windows package: https://chocolatey.org/packages/luke.portable
