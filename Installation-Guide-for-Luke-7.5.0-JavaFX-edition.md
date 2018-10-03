@@ -32,6 +32,9 @@ cd /path/to/luke-javafx-7.5.0/
 ./luke.sh
 ```
 
+For more details, see:
+http://mail.openjdk.java.net/pipermail/openjfx-dev/2018-May/021819.html
+
 ### for Windows users
 
 1. Download JavaFX SDK from here ("JavaFX Windows SDK"):
