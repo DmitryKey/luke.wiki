@@ -41,7 +41,9 @@ https://gluonhq.com/products/javafx/
 
 3. Set the environment variable `JFX_HOME` to inform Luke the JavaFX module path.
 
-4. Run `luke.bat`
+4. Add `JFX_HOME\bin` to `Path` variable.
+
+5. Run `luke.bat`
 
 ```
 cd ¥path¥to¥luke-javafx-7.5.0
