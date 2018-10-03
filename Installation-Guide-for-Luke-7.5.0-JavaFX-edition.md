@@ -16,7 +16,7 @@ https://gluonhq.com/products/javafx/
 2. Extract the archive.
 
 ```
-unzip openjfx-11_<platform>-x64_bin-sdk.zip /path/to/your/javafx/dir
+unzip openjfx-11_<platform>-x64_bin-sdk.zip -d /path/to/your/javafx/dir
 ```
 
 3. Set the environment variable `JFX_HOME` to inform Luke the JavaFX module path.
