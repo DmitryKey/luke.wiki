@@ -45,6 +45,8 @@ https://gluonhq.com/products/javafx/
 
 4. Add `JFX_HOME\bin` to `Path` variable.
 
+![Path variable](img/env_path.png)
+
 5. Run `luke.bat`
 
 ```
