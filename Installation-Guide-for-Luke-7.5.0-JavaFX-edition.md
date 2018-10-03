@@ -43,7 +43,7 @@ https://gluonhq.com/products/javafx/
 
 ![JFX_HOME variable](img/env_javafx_home.png)
 
-4. Add `JFX_HOME\bin` to `Path` variable.
+4. Add `%JFX_HOME%\bin` to `Path` variable.
 
 ![Path variable](img/env_path.png)
 
@@ -51,7 +51,7 @@ https://gluonhq.com/products/javafx/
 
 ```
 cd ¥path¥to¥luke-javafx-7.5.0
-.¥luke.sh
+.¥luke.bat
 ```
 
 ## How to install with Oracle JDK 8 (or 9, 10)
@@ -85,9 +85,11 @@ yum install java-1.8.0-openjdk-openjfx.x86_64
 ### for Mac users
 
 // TBD
+
 // If you have information for this, please let us know :)
 
 ### for Windows users
 
 // TBD
+
 // If you have information for this, please let us know :)
