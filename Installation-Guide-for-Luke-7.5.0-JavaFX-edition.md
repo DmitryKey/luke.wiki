@@ -57,12 +57,12 @@ cd ¥path¥to¥luke-javafx-7.5.0
 .¥luke.bat
 ```
 
-## How to install with Oracle JDK 8 (or 9, 10)
+## How to install with OracleJDK 8 (or 9, 10)
 
 You do not need any extra modules to run JavaFX Luke. Just run `luke.sh` or `luke.bat`.
 
 [Note]
-Please **DO NOT** set the `JFX_HOME` environment variable (this is for JDK11/JavaFX11 configuration) when you run Luke with JDK 8. This is a limitation of the current start script.
+Please **DO NOT** set the `JFX_HOME` environment variable (this is for JDK11/JavaFX11 configuration) when you run Luke with OracleJDK 8. This is a limitation of the current start script.
 
 ## How to install with OpenJDK 8
 
