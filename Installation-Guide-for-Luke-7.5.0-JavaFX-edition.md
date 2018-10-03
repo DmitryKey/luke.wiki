@@ -41,7 +41,7 @@ https://gluonhq.com/products/javafx/
 
 3. Set the environment variable `JFX_HOME` to inform Luke the JavaFX module path.
 
-![JFX_HOME variable](wiki/img/env_javafx_home.png)
+![JFX_HOME variable](img/env_javafx_home.png)
 
 4. Add `JFX_HOME\bin` to `Path` variable.
 
