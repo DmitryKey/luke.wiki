@@ -79,13 +79,13 @@ sudo apt-get install openjfx
 Install openjfx package by dnf.
 
 ```
-dnf install java-1.8.0-openjdk-openjfx.x86_64
+sudo dnf install java-1.8.0-openjdk-openjfx.x86_64
 ```
 
 Or for older distributions,
 
 ```
-yum install java-1.8.0-openjdk-openjfx.x86_64
+sudo yum install java-1.8.0-openjdk-openjfx.x86_64
 ```
 
 ### for Mac users
