@@ -2,7 +2,7 @@
 
 As of the JDK 11, [JavaFX was decoupled from Oracle JDK](https://blogs.oracle.com/java-platform-group/the-future-of-javafx-and-other-java-client-roadmap-updates).
 
-So you need to install the OpenJFX module separately and link it to the JVM process to run Luke 7.5.0 (JavaFX ed.) with JDK 11. Here is the installation guide to run JavaFX Luke. Also, we will add some guide for JDK 8 users in the later part of this document.
+So you need to install the JavaFX module separately and link it to the JVM process to run Luke 7.5.0 (JavaFX ed.) with JDK 11. Here is the installation guide to run JavaFX Luke. Also, we will add some guide for JDK 8 users in the later part of this document.
 
 If you have any problems with JavaFX installation, you can raise an issue and we will make the effort to help you. However, please consider to use [the Swing edition Luke](https://github.com/DmitryKey/luke/releases/tag/luke-swing-7.5.0) rather than digging this direction. The Swing edition is still under active development but it provides the very same features the JavaFX edition does.
 
