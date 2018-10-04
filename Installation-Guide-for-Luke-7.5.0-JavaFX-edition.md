@@ -22,7 +22,7 @@ unzip openjfx-11_<platform>-x64_bin-sdk.zip -d /path/to/your/javafx/dir
 3. Set the environment variable `JFX_HOME` to inform Luke the JavaFX module path.
 
 ```
-export JFX_HOME=/path/to/your/javafx/dir/javafx11homedir
+export JFX_HOME=/path/to/your/javafx/dir/javafx-sdk-11
 ```
 
 4. Run `luke.sh`
