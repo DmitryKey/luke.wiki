@@ -1,6 +1,7 @@
-**Note**
+**Note:**
+
 **This page describes Thinlet Luke's functionality**
-**Current version of Luke (implemented by Swing) is not support it.**
+**Current version of Luke (implemented by Swing) is not support index exporting.**
 
 ***
 
