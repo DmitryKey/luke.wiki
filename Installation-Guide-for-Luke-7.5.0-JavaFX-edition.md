@@ -6,7 +6,7 @@ So you need to install the JavaFX module separately and link it to the JVM proce
 
 If you have any problems with JavaFX installation, you can raise an issue and we will make the effort to help you. However, please consider to use [the Swing edition Luke](https://github.com/DmitryKey/luke/releases/tag/luke-swing-7.5.0) rather than digging the solutions for that. The Swing edition is still under active development but it provides the very same features the JavaFX edition does.
 
-## How to install widh JDK 11
+## How to install with JDK 11
 
 ### for Mac/Linux users
 
